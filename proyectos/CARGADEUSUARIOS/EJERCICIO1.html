@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carga de usuarios</title>
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <div class="row bg-primary text-white py-3">
+    <div class="col-12">
+      <h4 class="mb-0">Carga de usuarios</h4>
+    </div>
+  </div>
+
+  <!-- Formulario -->
+  <div class="container mt-4">
+    <form>
+      <!-- Código -->
+      <div class="form-group row mt-2">
+        <label for="codigo" class="col-sm-3 col-form-label">Código</label>
+        <div class="col-sm-6">
+          <input type="text" id="codigo" class="form-control" placeholder="Código">
+        </div>
+        <div class="col-sm-3 text-right">
+          <button type="button" class="btn btn-primary">
+  <i class="fa-solid fa-magnifying-glass"></i> 
+</button>
+
+        </div>
+      </div>
+
+      <!-- Nombre -->
+      <div class="form-group row mt-2">
+        <label for="nombre" class="col-sm-3 col-form-label">Nombre</label>
+        <div class="col-sm-9">
+          <input type="text" id="nombre" class="form-control" placeholder="Nombre">
+        </div>
+      </div>
+
+      <!-- Login -->
+      <div class="form-group row mt-2">
+        <label for="login" class="col-sm-3 col-form-label">Login</label>
+        <div class="col-sm-9">
+          <input type="text" id="login" class="form-control" placeholder="Login">
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group row mt-2">
+        <label for="password" class="col-sm-3 col-form-label">Password</label>
+        <div class="col-sm-9">
+          <input type="password" id="password" class="form-control" placeholder="Password">
+        </div>
+      </div>
+
+      <!-- Repetir Password -->
+      <div class="form-group row mt-2">
+        <label for="repetir" class="col-sm-3 col-form-label">Repetir Password</label>
+        <div class="col-sm-9">
+          <input type="password" id="repetir" class="form-control" placeholder="Repetir Password">
+        </div>
+      </div>
+
+      <!-- Botones alineados a la derecha -->
+      <div class="card-footer text-end rounded-0 mt-4">
+        <div class="col-sm-12 text-right">
+          <button type="button" class="btn btn-primary btn-sm">Agregar</button>
+          <button type="button" disabled class="btn btn-primary btn-sm">Modificar</button>
+          <button type="button" disabled class="btn btn-primary btn-sm">Eliminar</button>
+          <button type="reset" disabled class="btn btn-primary btn-sm">Cancelar</button>
+          <button type="button" class="btn btn-primary btn-sm">Salir</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+
+  <script src="jquery-3.3.1.min.js"></script>
+  <script src="./js/bootstrap.js"></script>
+</body>
+</html>

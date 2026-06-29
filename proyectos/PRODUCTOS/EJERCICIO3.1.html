@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Productos</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+
+<!-- Barra de navegación -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">IDT</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Encabezado -->
+<div class="container mt-4">
+  <h2 class="text-center mb-4 text-dark">Productos</h2>
+
+  <!-- Primera fila de productos -->
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="https://storage.googleapis.com/media-breathecode/68142ae0f78a4ef794b7bf0d26b7e4d7c0c2c66570346195a342f5f57f94e50b" class="card-img-top" alt="Curso JAVA">
+        <div class="card-body">
+          <h5 class="card-title">Curso de JAVA</h5>
+          <p class="card-text">JAVA es un lenguaje que nos permitirá introducirnos en el ambiente del software libre...</p>
+          <button class="btn btn-dark">Ver más</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="https://www.deustoformacion.com/sites/deustoformacion/2026-01/hacking-etico.jpg" class="card-img-top" alt="Curso PHP">
+        <div class="card-body">
+          <h5 class="card-title">Curso de Programación con PHP</h5>
+          <p class="card-text">Con este curso, serás capaz de adquirir los conocimientos necesarios para desarrollar sitios web...</p>
+          <button class="btn btn-dark">Ver más</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="https://maxmultimedia.com.uy/wp-content/uploads/2026/04/cursos-de-programacion.jpg" class="card-img-top" alt="Curso Intensivo">
+        <div class="card-body">
+          <h5 class="card-title">Curso Intensivo de Introducción a la Programación</h5>
+          <p class="card-text">Muchas veces pensamos en crear nuestros propios programas de computadora, pero no tenemos los conocimientos...</p>
+          <button class="btn btn-dark">Ver más</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Segunda fila de productos (oculta al inicio) -->
+  <div class="row d-none" id="filaExtra">
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="https://clasicdn.paraguay.com/pictures/2018/05/04/1107577/3862514L.jpg" class="card-img-top" alt="Curso Webmaster">
+        <div class="card-body">
+          <h5 class="card-title">Curso de Webmaster</h5>
+          <p class="card-text">El curso de Webmaster abarca en forma teórica y práctica cada aspecto del diseño y estructuración de sitios web...</p>
+          <button class="btn btn-dark">Ver más</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botón Mostrar Más -->
+  <div class="text-center mt-4">
+    <button id="btnMostrarMas" class="btn btn-dark">Mostrar Más...</button>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3 mt-4">
+  Copyright © Ejemplo de Sitio Web básico para el IDT
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+
+<!-- Script para mostrar más productos -->
+<script>
+  document.getElementById("btnMostrarMas").addEventListener("click", function() {
+    document.getElementById("filaExtra").classList.remove("d-none");
+    this.style.display = "none"; // Oculta el botón después de mostrar
+  });
+</script>
+
+</body>
+</html>
